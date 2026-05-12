@@ -1,0 +1,11 @@
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Domain/bin/Debug/net10.0/MiniShop.Domain.deps.json
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Domain/bin/Debug/net10.0/MiniShop.Domain.dll
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Domain/bin/Debug/net10.0/MiniShop.Domain.pdb
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Domain/obj/Debug/net10.0/MiniShop.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Domain/obj/Debug/net10.0/MiniShop.Domain.AssemblyInfoInputs.cache
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Domain/obj/Debug/net10.0/MiniShop.Domain.AssemblyInfo.cs
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Domain/obj/Debug/net10.0/MiniShop.Domain.csproj.CoreCompileInputs.cache
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Domain/obj/Debug/net10.0/MiniShop.Domain.dll
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Domain/obj/Debug/net10.0/refint/MiniShop.Domain.dll
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Domain/obj/Debug/net10.0/MiniShop.Domain.pdb
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Domain/obj/Debug/net10.0/ref/MiniShop.Domain.dll

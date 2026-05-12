@@ -1,0 +1,15 @@
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Application/bin/Debug/net10.0/MiniShop.Application.deps.json
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Application/bin/Debug/net10.0/MiniShop.Application.dll
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Application/bin/Debug/net10.0/MiniShop.Application.pdb
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Application/bin/Debug/net10.0/MiniShop.Domain.dll
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Application/bin/Debug/net10.0/MiniShop.Domain.pdb
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Application/obj/Debug/net10.0/MiniShop.Application.csproj.AssemblyReference.cache
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Application/obj/Debug/net10.0/MiniShop.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Application/obj/Debug/net10.0/MiniShop.Application.AssemblyInfoInputs.cache
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Application/obj/Debug/net10.0/MiniShop.Application.AssemblyInfo.cs
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Application/obj/Debug/net10.0/MiniShop.Application.csproj.CoreCompileInputs.cache
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Application/obj/Debug/net10.0/MiniShop.F363EBC7.Up2Date
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Application/obj/Debug/net10.0/MiniShop.Application.dll
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Application/obj/Debug/net10.0/refint/MiniShop.Application.dll
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Application/obj/Debug/net10.0/MiniShop.Application.pdb
+/Users/talhapakdil/Desktop/MiniShop/MiniShop.Application/obj/Debug/net10.0/ref/MiniShop.Application.dll
